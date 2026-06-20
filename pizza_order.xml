@@ -1,0 +1,53 @@
+<?xml-stylesheet href="pizza_order.xsl" type="text/xsl"?>
+<pizzaorders>
+
+    <order id="1001">
+        <coustomername>ali khan</coustomername>
+        <pizzaname>chicken tikka</pizzaname>
+        <size>large</size>
+        <quantity>2</quantity>
+        <price>2400</price>
+        <status>Delivered</status>
+    </order>
+
+    <order id="1002">
+        <coustomername>fiza</coustomername>
+        <pizzaname>chicken tikka</pizzaname>
+        <size>large</size>
+        <quantity>2</quantity>
+        <price>2400</price>
+        <status>Delivered</status>
+       
+    </order>
+
+
+    <order id="1003">
+        <coustomername>rida</coustomername>
+        <pizzaname>chicken tikka</pizzaname>
+        <size>large</size>
+        <quantity>2</quantity>
+        <price>2400</price>
+        <status>Delivered</status>
+    </order>
+
+
+    <order id="1004">
+        <coustomername>noman</coustomername>
+        <pizzaname>chicken tikka</pizzaname>
+        <size>large</size>
+        <quantity>2</quantity>
+        <price>2400</price>
+        <status>Delivered</status>
+    </order>
+
+
+    <order id="1005">
+        <coustomername>haya</coustomername>
+        <pizzaname>chicken tikka</pizzaname>
+        <size>large</size>
+        <quantity>2</quantity>
+        <price>2400</price>
+        <status>Delivered</status>
+    </order>
+
+</pizzaorders>
